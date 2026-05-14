@@ -1,0 +1,18 @@
+{
+  "appId": "com.testovoe",
+  "files": [
+    "dist-electron",
+    "dist-vue"
+  ],
+  "icon": "./desktopIcon.png",
+  "mac": {
+    "target": "dmg"
+  },
+  "linux": {
+    "target": "AppImage",
+    "category": "Utility"
+  },
+  "win": {
+    "target": ["portable", "msi"]
+  }
+}
