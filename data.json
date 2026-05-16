@@ -1,0 +1,1170 @@
+{
+  "groups": [
+    {
+      "id": 1,
+      "idParent": null,
+      "name": "Бытовая техника",
+      "logo": "/images/categories/home_appliances.png"
+    },
+    {
+      "id": 2,
+      "idParent": 1,
+      "name": "Техника для кухни",
+      "logo": "https://example.com/logos/kitchen.jpg"
+    },
+    {
+      "id": 3,
+      "idParent": 1,
+      "name": "Техника для дома",
+      "logo": "/logos/home_clean.png"
+    },
+    {
+      "id": 4,
+      "idParent": null,
+      "name": "Смартфоны и фототехника",
+      "logo": "https://cdn.shop.com/smartphones.png"
+    },
+    {
+      "id": 5,
+      "idParent": 4,
+      "name": "Смартфоны",
+      "logo": null
+    },
+    {
+      "id": 6,
+      "idParent": 4,
+      "name": "Фото- и видеокамеры",
+      "logo": "/images/cameras.png"
+    },
+    {
+      "id": 7,
+      "idParent": null,
+      "name": "Комплектующие для ПК",
+      "logo": "https://images.pc/pc_parts.svg"
+    },
+    {
+      "id": 8,
+      "idParent": 7,
+      "name": "Процессоры",
+      "logo": null
+    },
+    {
+      "id": 9,
+      "idParent": 7,
+      "name": "Видеокарты",
+      "logo": null
+    },
+    {
+      "id": 10,
+      "idParent": 7,
+      "name": "Оперативная память",
+      "logo": "/storage/ram_logo.png"
+    },
+    {
+      "id": 11,
+      "idParent": null,
+      "name": "Сетевое оборудование",
+      "logo": "https://networking.ru/logo.svg"
+    },
+    {
+      "id": 12,
+      "idParent": 11,
+      "name": "Маршрутизаторы",
+      "logo": null
+    },
+    {
+      "id": 13,
+      "idParent": 11,
+      "name": "Коммутаторы",
+      "logo": null
+    },
+    {
+      "id": 14,
+      "idParent": null,
+      "name": "Красота и здоровье",
+      "logo": "/images/beauty_health.png"
+    },
+    {
+      "id": 15,
+      "idParent": 14,
+      "name": "Уход за волосами",
+      "logo": "https://example.com/hair.jpg"
+    },
+    {
+      "id": 16,
+      "idParent": 14,
+      "name": "Уход за лицом",
+      "logo": null
+    },
+    {
+      "id": 17,
+      "idParent": null,
+      "name": "Отдых и развлечения",
+      "logo": "https://media.entertainment/logo.png"
+    },
+    {
+      "id": 18,
+      "idParent": 17,
+      "name": "Настольные игры",
+      "logo": null
+    },
+    {
+      "id": 19,
+      "idParent": 17,
+      "name": "Спорт и улица",
+      "logo": "/sport_outdoor.svg"
+    },
+    {
+      "id": 20,
+      "idParent": null,
+      "name": "Инструменты и стройка",
+      "logo": "https://tools-store.com/logo.jpg"
+    },
+    {
+      "id": 21,
+      "idParent": 20,
+      "name": "Электроинструмент",
+      "logo": null
+    },
+    {
+      "id": 22,
+      "idParent": 20,
+      "name": "Ручной инструмент",
+      "logo": "/images/hand_tools.png"
+    }
+  ],
+  "items": [
+    {
+      "id": 101,
+      "idGroup": 2,
+      "product": {
+        "id": 1,
+        "name": "Электрический чайник Polaris PWK 1729CGL",
+        "price": 189000,
+        "description": "Быстрый нагрев, объём 1.7 л, металлический корпус",
+        "weight": 1.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 102,
+      "idGroup": 2,
+      "product": {
+        "id": 2,
+        "name": "Мультиварка Redmond RMC-M90",
+        "price": 549900,
+        "description": "20 автоматических программ, отложенный старт",
+        "weight": 3.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 103,
+      "idGroup": 2,
+      "product": {
+        "id": 23,
+        "name": "Микроволновая печь Samsung MW3500K",
+        "price": 399900,
+        "description": "23 литра, мощность 700 Вт, гриль",
+        "weight": 12.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 124,
+      "idGroup": 2,
+      "product": {
+        "id": 24,
+        "name": "Блендер Braun MQ 100",
+        "price": 279900,
+        "description": "Погружной, 600 Вт, насадка-венчик",
+        "weight": 1.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 125,
+      "idGroup": 2,
+      "product": {
+        "id": 25,
+        "name": "Хлебопечка Kenwood BM450",
+        "price": 799900,
+        "description": "15 программ, вес хлеба до 1.5 кг",
+        "weight": 6.8,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 126,
+      "idGroup": 2,
+      "product": {
+        "id": 26,
+        "name": "Электрическая мясорубка Zelmer 986.80",
+        "price": 449900,
+        "description": "Мощность 600 Вт, металлические ножи",
+        "weight": 4.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 127,
+      "idGroup": 2,
+      "product": {
+        "id": 27,
+        "name": "Тостер Tefal TT330030",
+        "price": 189900,
+        "description": "2 слота, 6 степеней прожарки",
+        "weight": 1.4,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 103,
+      "idGroup": 3,
+      "product": {
+        "id": 3,
+        "name": "Робот-пылесос Xiaomi Robot Vacuum S10",
+        "price": 1299900,
+        "description": "Навигация LDS, влажная уборка, 3000 Па",
+        "weight": 3.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 104,
+      "idGroup": 3,
+      "product": {
+        "id": 4,
+        "name": "Утюг Philips GC4567",
+        "price": 799000,
+        "description": "Непрерывная подача пара 45 г/мин, подошва SteamGlide",
+        "weight": 1.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 128,
+      "idGroup": 3,
+      "product": {
+        "id": 28,
+        "name": "Вертикальный пылесос Dyson V15 Detect",
+        "price": 3999900,
+        "description": "Лазерная подсветка, до 60 минут работы",
+        "weight": 2.6,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 129,
+      "idGroup": 3,
+      "product": {
+        "id": 29,
+        "name": "Очиститель воздуха Ballu AP-155",
+        "price": 1499900,
+        "description": "HEPA фильтр, площадь до 40 м²",
+        "weight": 5.3,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 130,
+      "idGroup": 3,
+      "product": {
+        "id": 30,
+        "name": "Увлажнитель воздуха Polaris PUH 950",
+        "price": 549900,
+        "description": "Ультразвуковой, 4 литра, аромакапсула",
+        "weight": 2.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 131,
+      "idGroup": 3,
+      "product": {
+        "id": 31,
+        "name": "Отпариватель Philips STH3000",
+        "price": 349900,
+        "description": "Ручной, 1100 Вт, резервуар 100 мл",
+        "weight": 0.9,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 132,
+      "idGroup": 5,
+      "product": {
+        "id": 5,
+        "name": "Смартфон Apple iPhone 15 Pro",
+        "price": 9999900,
+        "description": "6.1\", 256 ГБ, чип A17 Pro",
+        "weight": 0.187,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 133,
+      "idGroup": 5,
+      "product": {
+        "id": 6,
+        "name": "Смартфон Samsung Galaxy S24 Ultra",
+        "price": 11999900,
+        "description": "6.8\", 512 ГБ, 200 Мп камера, S Pen",
+        "weight": 0.232,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 134,
+      "idGroup": 5,
+      "product": {
+        "id": 32,
+        "name": "Смартфон Xiaomi 14T Pro",
+        "price": 7499900,
+        "description": "6.67\", 12/512 ГБ, 120 Гц AMOLED",
+        "weight": 0.209,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 135,
+      "idGroup": 5,
+      "product": {
+        "id": 33,
+        "name": "Смартфон Google Pixel 8 Pro",
+        "price": 8499900,
+        "description": "6.7\", чип Tensor G3, камера 50 Мп",
+        "weight": 0.213,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 136,
+      "idGroup": 5,
+      "product": {
+        "id": 34,
+        "name": "Смартфон OnePlus 12",
+        "price": 6999900,
+        "description": "6.82\", 16/512 ГБ, 100 Вт зарядка",
+        "weight": 0.22,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 137,
+      "idGroup": 5,
+      "product": {
+        "id": 35,
+        "name": "Смартфон Honor Magic6 Pro",
+        "price": 8999900,
+        "description": "6.8\", 12/512 ГБ, перископ 180 Мп",
+        "weight": 0.225,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 138,
+      "idGroup": 6,
+      "product": {
+        "id": 7,
+        "name": "Зеркальная камера Canon EOS R10",
+        "price": 7999900,
+        "description": "24 Мп, 4K видео, быстрый автофокус",
+        "weight": 0.8,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 139,
+      "idGroup": 6,
+      "product": {
+        "id": 8,
+        "name": "Экшн-камера GoPro Hero 12 Black",
+        "price": 4499900,
+        "description": "Водонепроницаемая 10 м, 5.3K видео",
+        "weight": 0.154,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 140,
+      "idGroup": 6,
+      "product": {
+        "id": 36,
+        "name": "Беззеркальная камера Sony A7 IV",
+        "price": 21999900,
+        "description": "33 Мп полный кадр, 4K 60fps",
+        "weight": 0.658,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 141,
+      "idGroup": 6,
+      "product": {
+        "id": 37,
+        "name": "Компактная камера DJI Osmo Pocket 3",
+        "price": 5499900,
+        "description": "1\" сенсор, 4K 120fps, стабилизация",
+        "weight": 0.179,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 142,
+      "idGroup": 6,
+      "product": {
+        "id": 38,
+        "name": "Объектив Canon RF 50mm f/1.8",
+        "price": 1499900,
+        "description": "Светосильный фикс для портретов",
+        "weight": 0.16,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 143,
+      "idGroup": 6,
+      "product": {
+        "id": 39,
+        "name": "Карта памяти 128 ГБ для камеры",
+        "price": 249900,
+        "description": "Sony SF-G, скорость чтения 300 МБ/с",
+        "weight": 0.002,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 144,
+      "idGroup": 8,
+      "product": {
+        "id": 9,
+        "name": "Процессор Intel Core i9-14900K",
+        "price": 5899900,
+        "description": "24 ядра, 32 потока, до 6 ГГц",
+        "weight": 0.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 145,
+      "idGroup": 8,
+      "product": {
+        "id": 40,
+        "name": "Процессор AMD Ryzen 9 7950X",
+        "price": 5299900,
+        "description": "16 ядер, 32 потока, AM5",
+        "weight": 0.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 146,
+      "idGroup": 8,
+      "product": {
+        "id": 41,
+        "name": "Процессор Intel Core i5-14600KF",
+        "price": 2799900,
+        "description": "14 ядер, 20 потоков, без графики",
+        "weight": 0.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 147,
+      "idGroup": 8,
+      "product": {
+        "id": 42,
+        "name": "Процессор AMD Ryzen 5 7600X",
+        "price": 1999900,
+        "description": "6 ядер, 12 потоков, 5.3 ГГц",
+        "weight": 0.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 148,
+      "idGroup": 8,
+      "product": {
+        "id": 43,
+        "name": "Кулер для процессора Noctua NH-D15",
+        "price": 899900,
+        "description": "Двухбашенный, 140 мм вентиляторы",
+        "weight": 1.32,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 149,
+      "idGroup": 9,
+      "product": {
+        "id": 10,
+        "name": "Видеокарта NVIDIA RTX 4080 Super",
+        "price": 11999900,
+        "description": "16 ГБ GDDR6X, трассировка лучей",
+        "weight": 1.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 150,
+      "idGroup": 9,
+      "product": {
+        "id": 44,
+        "name": "Видеокарта AMD Radeon RX 7900 XTX",
+        "price": 9999900,
+        "description": "24 ГБ GDDR6, 384-бит шина",
+        "weight": 1.6,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 151,
+      "idGroup": 9,
+      "product": {
+        "id": 45,
+        "name": "Видеокарта NVIDIA RTX 4070 Ti",
+        "price": 7499900,
+        "description": "12 ГБ GDDR6X, DLSS 3.0",
+        "weight": 1.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 152,
+      "idGroup": 9,
+      "product": {
+        "id": 46,
+        "name": "Видеокарта NVIDIA RTX 4060",
+        "price": 3299900,
+        "description": "8 ГБ GDDR6, для 1080p гейминга",
+        "weight": 0.9,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 153,
+      "idGroup": 9,
+      "product": {
+        "id": 47,
+        "name": "Видеокарта AMD Radeon RX 7700 XT",
+        "price": 4299900,
+        "description": "12 ГБ GDDR6, 192-бит",
+        "weight": 1.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 154,
+      "idGroup": 10,
+      "product": {
+        "id": 11,
+        "name": "Оперативная память 32 ГБ Kingston Fury",
+        "price": 1199900,
+        "description": "DDR5, 6000 МГц, CL36",
+        "weight": 0.07,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 155,
+      "idGroup": 10,
+      "product": {
+        "id": 48,
+        "name": "Оперативная память 16 ГБ Corsair Vengeance",
+        "price": 549900,
+        "description": "DDR4, 3600 МГц, CL18",
+        "weight": 0.06,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 156,
+      "idGroup": 10,
+      "product": {
+        "id": 49,
+        "name": "Оперативная память 64 ГБ G.Skill Trident Z",
+        "price": 2399900,
+        "description": "DDR5, 6400 МГц, RGB подсветка",
+        "weight": 0.12,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 157,
+      "idGroup": 10,
+      "product": {
+        "id": 50,
+        "name": "Оперативная память 8 ГБ Samsung",
+        "price": 249900,
+        "description": "DDR4, 3200 МГц, для офисных ПК",
+        "weight": 0.04,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 158,
+      "idGroup": 10,
+      "product": {
+        "id": 51,
+        "name": "Оперативная память 48 ГБ Patriot",
+        "price": 1599900,
+        "description": "DDR5, 5600 МГц, низкие тайминги",
+        "weight": 0.09,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 159,
+      "idGroup": 12,
+      "product": {
+        "id": 12,
+        "name": "Wi-Fi 6 роутер TP-Link Archer AX73",
+        "price": 849900,
+        "description": "AX5400, двухдиапазонный, 6 антенн",
+        "weight": 0.65,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 160,
+      "idGroup": 12,
+      "product": {
+        "id": 52,
+        "name": "Роутер Asus RT-AX88U Pro",
+        "price": 1799900,
+        "description": "Wi-Fi 6, 2.5G порт, поддержка Mesh",
+        "weight": 0.72,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 161,
+      "idGroup": 12,
+      "product": {
+        "id": 53,
+        "name": "Роутер Keenetic Hero KN-2610",
+        "price": 1149900,
+        "description": "Wi-Fi 6, USB 3.0, до 100 устройств",
+        "weight": 0.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 162,
+      "idGroup": 12,
+      "product": {
+        "id": 54,
+        "name": "Mesh система Xiaomi Mesh System AX3000",
+        "price": 1299900,
+        "description": "3 устройства, покрытие до 500 м²",
+        "weight": 1.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 163,
+      "idGroup": 12,
+      "product": {
+        "id": 55,
+        "name": "4G роутер Huawei B535",
+        "price": 799900,
+        "description": "Слот для SIM, до 150 Мбит/с",
+        "weight": 0.38,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 164,
+      "idGroup": 13,
+      "product": {
+        "id": 13,
+        "name": "Коммутатор TP-Link TL-SG108",
+        "price": 199900,
+        "description": "8 портов, гигабит, металлический корпус",
+        "weight": 0.6,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 165,
+      "idGroup": 13,
+      "product": {
+        "id": 56,
+        "name": "Коммутатор D-Link DGS-1210-28",
+        "price": 999900,
+        "description": "28 портов, управляемый, L2",
+        "weight": 2.3,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 166,
+      "idGroup": 13,
+      "product": {
+        "id": 57,
+        "name": "PoE коммутатор 8 портов",
+        "price": 749900,
+        "description": "4 PoE порта (65W), для камер",
+        "weight": 0.85,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 167,
+      "idGroup": 13,
+      "product": {
+        "id": 58,
+        "name": "Коммутатор Ubiquiti UniFi Switch Lite 16 PoE",
+        "price": 1799900,
+        "description": "16 портов, 8 PoE, 60 Вт",
+        "weight": 1.4,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 168,
+      "idGroup": 13,
+      "product": {
+        "id": 59,
+        "name": "Медиаконвертер SC - RJ45",
+        "price": 44900,
+        "description": "Оптоволокно в медь, 1000 Мбит",
+        "weight": 0.15,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 169,
+      "idGroup": 15,
+      "product": {
+        "id": 14,
+        "name": "Шампунь Чистая линия",
+        "price": 32000,
+        "description": "Сделает ваши волосы неотразимыми",
+        "weight": 0.4,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 170,
+      "idGroup": 15,
+      "product": {
+        "id": 15,
+        "name": "Кондиционер для волос Elseve",
+        "price": 39900,
+        "description": "Восстановление и блеск",
+        "weight": 0.4,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 171,
+      "idGroup": 15,
+      "product": {
+        "id": 60,
+        "name": "Маска для волос L'Oreal",
+        "price": 69900,
+        "description": "Питательная, для сухих волос",
+        "weight": 0.3,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 172,
+      "idGroup": 15,
+      "product": {
+        "id": 61,
+        "name": "Фен Philips BHD500",
+        "price": 649900,
+        "description": "Сушка 2100 Вт, ионизация",
+        "weight": 0.75,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 173,
+      "idGroup": 15,
+      "product": {
+        "id": 62,
+        "name": "Выпрямитель волос Rowenta",
+        "price": 429900,
+        "description": "Керамические пластины, нагрев до 230°C",
+        "weight": 0.42,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 174,
+      "idGroup": 16,
+      "product": {
+        "id": 16,
+        "name": "Увлажняющий крем Nivea",
+        "price": 18900,
+        "description": "Для сухой кожи, 50 мл",
+        "weight": 0.05,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 175,
+      "idGroup": 16,
+      "product": {
+        "id": 63,
+        "name": "Тоник для лица Garnier",
+        "price": 15900,
+        "description": "Очищающий, без спирта",
+        "weight": 0.2,
+        "unitType": "л"
+      }
+    },
+    {
+      "id": 176,
+      "idGroup": 16,
+      "product": {
+        "id": 64,
+        "name": "Сыворотка для лица Vichy Mineral 89",
+        "price": 49900,
+        "description": "Гиалуроновая кислота, 50 мл",
+        "weight": 0.08,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 177,
+      "idGroup": 16,
+      "product": {
+        "id": 65,
+        "name": "Маска для лица очищающая",
+        "price": 12900,
+        "description": "На основе глины, 100 мл",
+        "weight": 0.12,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 178,
+      "idGroup": 16,
+      "product": {
+        "id": 66,
+        "name": "Крем от морщин L'Oreal Revitalift",
+        "price": 59900,
+        "description": "С ретинолом, 50 мл",
+        "weight": 0.05,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 179,
+      "idGroup": 18,
+      "product": {
+        "id": 17,
+        "name": "Игра Монополия",
+        "price": 199900,
+        "description": "Классическая версия",
+        "weight": 1.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 180,
+      "idGroup": 18,
+      "product": {
+        "id": 67,
+        "name": "Игра UNO",
+        "price": 69900,
+        "description": "Карточная игра для всей семьи",
+        "weight": 0.22,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 181,
+      "idGroup": 18,
+      "product": {
+        "id": 68,
+        "name": "Игра Джанга",
+        "price": 129900,
+        "description": "Набор деревянных блоков, 54 шт",
+        "weight": 0.85,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 182,
+      "idGroup": 18,
+      "product": {
+        "id": 69,
+        "name": "Игра Имаджинариум",
+        "price": 159900,
+        "description": "Ассоциативная игра с картами",
+        "weight": 1.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 183,
+      "idGroup": 18,
+      "product": {
+        "id": 70,
+        "name": "Пазл 1000 элементов",
+        "price": 99900,
+        "description": "Коллекционная серия",
+        "weight": 0.65,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 184,
+      "idGroup": 19,
+      "product": {
+        "id": 18,
+        "name": "Футбольный мяч Adidas",
+        "price": 249900,
+        "description": "Размер 5, официальный",
+        "weight": 0.43,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 185,
+      "idGroup": 19,
+      "product": {
+        "id": 71,
+        "name": "Палатка 3-местная Nova Tour",
+        "price": 499900,
+        "description": "Водонепроницаемая, двухслойная",
+        "weight": 3.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 186,
+      "idGroup": 19,
+      "product": {
+        "id": 72,
+        "name": "Рюкзак 40л Deuter",
+        "price": 699900,
+        "description": "Трекинг, ортопедическая спинка",
+        "weight": 1.4,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 187,
+      "idGroup": 19,
+      "product": {
+        "id": 73,
+        "name": "Самокат электронный Kugoo Kirin M4",
+        "price": 4899900,
+        "description": "Мощность 500 Вт, запас хода 40 км",
+        "weight": 18.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 188,
+      "idGroup": 19,
+      "product": {
+        "id": 74,
+        "name": "Роликовые коньки Powerslide",
+        "price": 899900,
+        "description": "Размер 41-44, регулируемые",
+        "weight": 1.8,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 189,
+      "idGroup": 21,
+      "product": {
+        "id": 19,
+        "name": "Аккумуляторная дрель Bosch GSR 120-LI",
+        "price": 549900,
+        "description": "12 В, 2 аккумулятора, 30 Нм",
+        "weight": 1.2,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 190,
+      "idGroup": 21,
+      "product": {
+        "id": 75,
+        "name": "Перфоратор Makita HR2475",
+        "price": 799900,
+        "description": "780 Вт, 2.7 Дж, SDS+",
+        "weight": 3.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 191,
+      "idGroup": 21,
+      "product": {
+        "id": 76,
+        "name": "Шуруповерт DeWalt DCD709",
+        "price": 999900,
+        "description": "18 В, 65 Нм, безщеточный",
+        "weight": 1.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 192,
+      "idGroup": 21,
+      "product": {
+        "id": 77,
+        "name": "Лобзик электрический Bort",
+        "price": 299900,
+        "description": "500 Вт, регулировка оборотов",
+        "weight": 1.9,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 193,
+      "idGroup": 21,
+      "product": {
+        "id": 78,
+        "name": "Шлифмашинка ленточная Einhell",
+        "price": 399900,
+        "description": "850 Вт, скорость 380 м/мин",
+        "weight": 2.4,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 194,
+      "idGroup": 22,
+      "product": {
+        "id": 20,
+        "name": "Набор отвёрток Stanley 12 предметов",
+        "price": 129900,
+        "description": "Биты с насечкой, магнитные",
+        "weight": 0.35,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 195,
+      "idGroup": 22,
+      "product": {
+        "id": 79,
+        "name": "Молоток 500 г Matrix",
+        "price": 24900,
+        "description": "Сталь 45, резиновая рукоятка",
+        "weight": 0.5,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 196,
+      "idGroup": 22,
+      "product": {
+        "id": 80,
+        "name": "Разводной ключ 250 мм",
+        "price": 18900,
+        "description": "Зубчатая губка, хромованадий",
+        "weight": 0.45,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 197,
+      "idGroup": 22,
+      "product": {
+        "id": 81,
+        "name": "Рулетка 5 м Bison",
+        "price": 12900,
+        "description": "Двусторонняя, клипса на пояс",
+        "weight": 0.18,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 198,
+      "idGroup": 22,
+      "product": {
+        "id": 82,
+        "name": "Нож строительный OLFA",
+        "price": 19900,
+        "description": "Выдвижной, обломные лезвия",
+        "weight": 0.08,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 199,
+      "idGroup": 1,
+      "product": {
+        "id": 83,
+        "name": "Стиральная машина LG AI DD",
+        "price": 3999900,
+        "description": "Барабан 12 кг, инверторный мотор",
+        "weight": 72,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 200,
+      "idGroup": 1,
+      "product": {
+        "id": 84,
+        "name": "Холодильник Samsung",
+        "price": 5999900,
+        "description": "Side-by-Side, 650 л, No Frost",
+        "weight": 95,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 201,
+      "idGroup": 4,
+      "product": {
+        "id": 85,
+        "name": "Фотоаппарат моментальной печати Instax",
+        "price": 649900,
+        "description": "Mini 12, пастельный",
+        "weight": 0.29,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 202,
+      "idGroup": 4,
+      "product": {
+        "id": 86,
+        "name": "Смарт-часы Xiaomi Watch 2 Pro",
+        "price": 299900,
+        "description": "GPS, AMOLED, 5 ATM",
+        "weight": 0.048,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 203,
+      "idGroup": 11,
+      "product": {
+        "id": 87,
+        "name": "Патч-корд Cat6 5 м",
+        "price": 34900,
+        "description": "Медный экранированный",
+        "weight": 0.1,
+        "unitType": "кг"
+      }
+    },
+    {
+      "id": 204,
+      "idGroup": 11,
+      "product": {
+        "id": 88,
+        "name": "Сетевой фильтр Pilot XPro",
+        "price": 16900,
+        "description": "5 розеток, защита 3200 Вт",
+        "weight": 0.45,
+        "unitType": "кг"
+      }
+    }
+  ]
+}

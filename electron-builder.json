@@ -4,6 +4,10 @@
     "dist-electron",
     "dist-vue"
   ],
+  "extraResources": ["dist-electron/preload.cjs", {
+    "from": "data.json",
+    "to": "data.json"
+  }],
   "icon": "./desktopIcon.png",
   "mac": {
     "target": "dmg"
