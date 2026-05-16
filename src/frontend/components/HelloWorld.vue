@@ -3,7 +3,6 @@ import { ref } from 'vue';
 let someText = ref<string>('Дальше будет новый текст - ');
 const buttonHandler = () => {
   someText.value += ' текст';
-  // @ts-ignore
   window.electronAPI.getCatalog().then((data) => console.log(data));
 };
 </script>

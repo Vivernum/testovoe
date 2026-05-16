@@ -9,7 +9,7 @@ const getCatalog = async () => {
     const dataPath = getDataPath();
 
     const rawData = await fs.promises.readFile(dataPath, { encoding: 'utf-8' });
-    const result = JSON.parse(rawData);
+    const result: TData = JSON.parse(rawData);
     return result;
   } catch (err) {
     console.log(err);
