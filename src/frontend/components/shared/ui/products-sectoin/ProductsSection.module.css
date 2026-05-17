@@ -1,0 +1,34 @@
+.mainSection {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 20px;
+}
+
+.itemsSection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-rows: auto;
+  gap: var(--items-gap);
+  justify-items: center;
+}
+
+.sectionTitle {
+  font-size: 24px;
+  margin-block-end: 20px;
+}
+
+.groupSection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-rows: auto;
+  gap: var(--items-gap);
+  justify-items: center;
+}
+
+.border {
+  border: 1px solid var(--secondary-color);
+  border-radius: 10px;
+  margin-block: 20px;
+  width: 100%;
+}

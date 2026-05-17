@@ -1,0 +1,120 @@
+.inputContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  border-block-end: 1px solid var(--secondary-color);
+  margin-block-end: 20px;
+}
+
+.input {
+  background-color: var(--secondary-color);
+  min-width: 250px;
+  overflow: hidden;
+  padding: 5px 20px;
+  border-radius: 15px;
+  outline: none;
+  color: #fff;
+  transition: box-shadow 0.2s linear;
+  margin-block-end: 20px;
+}
+
+.input:focus {
+  box-shadow: 1px 1px 2px 2px var(--text-hover-color);
+}
+
+.searchWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% - 15px);
+  left: 0;
+  right: 0;
+  background-color: var(--secondary-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  overflow: hidden;
+  animation: slideDown 0.2s ease;
+}
+
+.dropdownList {
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.dropdownItem {
+  padding: 10px 20px;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+}
+
+.dropdownItem:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.dropdownItemActive {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.dropdownItem :deep(mark) {
+  background-color: var(--text-hover-color);
+  color: #000;
+  padding: 0;
+  border-radius: 2px;
+}
+
+.dropdownFooter {
+  padding: 8px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-enter-active,
+.dropdown-leave-active {
+  transition: all 0.2s ease;
+}
+
+.dropdown-enter-from,
+.dropdown-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.dropdownList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dropdownList::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+
+.dropdownList::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
+
+.dropdownList::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}

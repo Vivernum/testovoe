@@ -1,3 +1,36 @@
+:root {
+  font-size: 18px;
+
+  --main-color: #fff;
+  --secondary-color: #cfcfcf;
+
+  --text-color: #000;
+  --text-hover-color: #202020;
+  
+  --groups-gap: 10px;
+  --items-gap: 20px;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+:root.light {
+  --main-color: #fff;
+  --secondary-color: #cfcfcf;
+
+  --text-color: #000;
+  --text-hover-color: #202020;
+}
+
+:root.dark {
+  --main-color: #1b1b1b;
+  --secondary-color: #292929;
+
+  --text-color: #808080;
+  --text-hover-color: #fff;
+}
+
 *,
 *::before,
 *::after {
@@ -14,16 +47,17 @@ p {
   margin: 0;
 }
 
-:root {
-  font-size: 18px;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    
-  }
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--main-color);
+  color: var(--text-color);
+  margin: 0;
 }
