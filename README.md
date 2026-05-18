@@ -9,4 +9,6 @@
 `npm run dist:linux`
 `npm run dist:mac`
 
+Сборка помещается в /dist в корне проекта
+
 Тестировалось только на windows
