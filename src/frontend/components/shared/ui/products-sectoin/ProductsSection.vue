@@ -5,7 +5,7 @@ import ProductItem from '../product/ProductItem.vue';
 import GroupItem from '../group-item/GroupItem.vue';
 import SearchInput from '../search-input/SearchInput.vue';
 import type { CatalogItem, TGroup } from '../../../../types';
-import { computed, watch } from 'vue';
+import { computed } from 'vue';
 
 const {
   items,
@@ -18,23 +18,19 @@ const {
 const output = computed<{
   items: CatalogItem[]
   groups: TGroup[],
-}>(() => ({ items: [], groups: [] }));
-
-const updateOutput = () => {
+}>(() => {
   if (!filter) {
-    output.value.items = items;
-    output.value.groups = [];
-  } else {
-    output.value.items = items.filter(item => item.idGroup === filter);
-    output.value.groups = subGroups.filter(group => group.idParent === filter);
+    return {
+      items,
+      groups: [],
+    }
   }
-}
 
-updateOutput();
-
-watch([() => filter], () => {
-  updateOutput();
-}, { deep: true });
+  return {
+    items: items.filter(item => item.idGroup === filter),
+    groups: subGroups.filter(group => group.idParent === filter),
+  }
+});
 
 </script>
 
