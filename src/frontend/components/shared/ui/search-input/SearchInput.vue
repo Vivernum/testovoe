@@ -2,22 +2,15 @@
 import { computed, ref } from 'vue';
 import styles from './SearchInput.module.css';
 import type { SearchInputProps } from './types';
+import useCatalogStore from '../../stores/catalogStore';
+import { storeToRefs } from 'pinia';
 
-const { items, openModal } = defineProps<SearchInputProps>();
+const { openModal } = defineProps<SearchInputProps>();
 
-const searchQuery = ref('');
+const store = useCatalogStore();
+const { searchQuery, filteredItems } = storeToRefs(store);
+
 const isDropdownOpen = ref(false);
-const selectedIndex = ref(-1);
-
-const filteredItems = computed(() => {
-  if (!searchQuery.value.trim()) {
-    return [];
-  }
-  
-  return items.filter(item => 
-    item.product.name.toLowerCase().includes(searchQuery.value.toLowerCase())
-  );
-});
 
 const showDropdown = computed(() => 
   isDropdownOpen.value && filteredItems.value.length > 0
@@ -26,25 +19,16 @@ const showDropdown = computed(() =>
 const handleInput = (event: Event) => {
   searchQuery.value = (event.target as HTMLInputElement).value;
   isDropdownOpen.value = true;
-  selectedIndex.value = -1;
-};
-
-
-const handleBlur = () => {
-  isDropdownOpen.value = false;
-  selectedIndex.value = -1;
 };
 
 const selectItem = (item: string) => {
   searchQuery.value = item;
   isDropdownOpen.value = false;
-  selectedIndex.value = -1;
 };
 
 const handleKeyDown = (event: KeyboardEvent) => {
   if (event.key === 'Escape') {
     isDropdownOpen.value = false;
-    selectedIndex.value = -1;
   }
 }
 
@@ -59,7 +43,6 @@ const handleKeyDown = (event: KeyboardEvent) => {
       :class="styles.input"
       :placeholder="'Search'"
       @input="handleInput"
-      @blur="handleBlur"
       @keydown="handleKeyDown"
       >
     </div>
@@ -67,14 +50,10 @@ const handleKeyDown = (event: KeyboardEvent) => {
         <div v-if="showDropdown" :class="styles.dropdown">
           <ul :class="styles.dropdownList">
             <li
-              v-for="(item, index) in filteredItems"
+              v-for="item in filteredItems"
               :key="item.id"
-              :class="[
-                styles.dropdownItem,
-                { [styles.dropdownItemActive]: index === selectedIndex }
-              ]"
+              :class="styles.dropdownItem"
               @mousedown.prevent="selectItem(item.product.name)"
-              @mouseenter="selectedIndex = index"
               @click="openModal(item)"
             >
               {{ item.product.name }}

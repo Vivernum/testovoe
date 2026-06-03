@@ -2,9 +2,12 @@
 import { ref } from 'vue';
 import GroupItem from '../group-item/GroupItem.vue';
 import styles from './GroupsBar.module.css';
-import type { GroupsBarProps } from './types';
+import useCatalogStore from '../../stores/catalogStore';
+import { storeToRefs } from 'pinia';
 
-const { catalogs, callback } = defineProps<GroupsBarProps>();
+const store = useCatalogStore();
+const { catalogs } = storeToRefs(store);
+const { filterChangeHandler } = store;
 
 const theme = ref<string>('light');
 
@@ -27,12 +30,12 @@ const toggleTheme = () => {
         :class="styles.groupListItem"
         v-for="catalog in catalogs"
         :key="catalog.id"
-        @click="callback(catalog.id)"
+        @click="filterChangeHandler(catalog.id)"
       >
         <GroupItem :item="catalog" />
       </li>
     </ul>
-    <button :class="styles.resetButton" :type="'button'" @click="(callback(null))">Сбросить фильтры</button>
+    <button :class="styles.resetButton" :type="'button'" @click="(filterChangeHandler(null))">Сбросить фильтры</button>
   </nav>
 
 </template>

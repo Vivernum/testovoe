@@ -1,36 +1,17 @@
 <script setup lang="ts">
 import styles from './ProductsSection.module.css';
+import { storeToRefs } from 'pinia';
 import type { ProductsSectionProps } from './types';
 import ProductItem from '../product/ProductItem.vue';
 import GroupItem from '../group-item/GroupItem.vue';
 import SearchInput from '../search-input/SearchInput.vue';
-import type { CatalogItem, TGroup } from '../../../../types';
-import { computed } from 'vue';
+import useCatalogStore from '../../stores/catalogStore';
 
-const {
-  items,
-  subGroups,
-  filter,
-  callback,
-  openModal
-} = defineProps<ProductsSectionProps>();
+const { openModal } = defineProps<ProductsSectionProps>();
 
-const output = computed<{
-  items: CatalogItem[]
-  groups: TGroup[],
-}>(() => {
-  if (!filter) {
-    return {
-      items,
-      groups: [],
-    }
-  }
-
-  return {
-    items: items.filter(item => item.idGroup === filter),
-    groups: subGroups.filter(group => group.idParent === filter),
-  }
-});
+const store = useCatalogStore();
+const { filteredProducts } = storeToRefs(store);
+const { filterChangeHandler } = store;
 
 </script>
 
@@ -38,20 +19,20 @@ const output = computed<{
 
   <section :class="styles.mainSection">
 
-    <SearchInput :items="items" :open-modal="openModal"/>
+    <SearchInput :open-modal="openModal"/>
 
-    <div v-if="output.groups.length > 0">
+    <div v-if="filteredProducts.groups.length > 0">
       <h2 :class="styles.sectionTitle">Подкатегории</h2>
       <div :class="styles.groupSection">
-        <GroupItem v-for="group in output.groups" :key="group.id" :item="group" :callback="callback" />
+        <GroupItem v-for="group in filteredProducts.groups" :key="group.id" :item="group" :callback="filterChangeHandler" />
       </div>
       <div :class="styles.border"></div>
     </div>
 
-    <div v-if="output.items.length > 0">
+    <div v-if="filteredProducts.items.length > 0">
       <h2 :class="styles.sectionTitle">Товары</h2>
       <div :class="styles.itemsSection">
-        <ProductItem v-for="item in output.items" :key="item.id" :item="item" :openModal="openModal" />
+        <ProductItem v-for="item in filteredProducts.items" :key="item.id" :item="item" :openModal="openModal" />
       </div>
     </div>
     <h2 v-else :class="styles.sectionTitle">Ничего не найдено :с</h2>
