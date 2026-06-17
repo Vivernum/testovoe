@@ -1,8 +1,22 @@
 <script setup lang="ts">
+import { onMounted, onUnmounted } from 'vue';
 import styles from './Modal.module.css';
 import type { ModalWindowProps } from './types';
 
 const { isOpen, item, closeModal } = defineProps<ModalWindowProps>();
+
+const handleEscape = (event: KeyboardEvent) => {
+  event.stopPropagation();
+  if (event.key === 'Escape' && isOpen) closeModal();
+};
+
+onMounted(() => {
+  window.addEventListener('keydown', handleEscape);
+});
+
+onUnmounted(() => {
+  window.removeEventListener('keydown', handleEscape);
+});
 
 </script>
 
