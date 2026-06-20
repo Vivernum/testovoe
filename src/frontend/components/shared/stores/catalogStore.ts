@@ -21,6 +21,9 @@ const useCatalogStore = defineStore('catalog', () => {
     if (searchQuery.value === '') return [];
     return items.value.filter(item => item.product.name.toLowerCase().includes(searchQuery.value.toLowerCase()))
   });
+  const setSearchQuery = (value: string) => {
+    searchQuery.value = value;
+  };
 
   const filter = ref<number | null>(null);
   const filterChangeHandler = (value: number | null) => {
@@ -48,6 +51,7 @@ const useCatalogStore = defineStore('catalog', () => {
     isCatalogLoaded,
     updateCatalogItems,
     searchQuery,
+    setSearchQuery,
     filteredItems,
   };
 });

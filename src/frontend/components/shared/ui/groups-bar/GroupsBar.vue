@@ -1,24 +1,40 @@
-<script setup lang="ts">
-import { ref } from 'vue';
+<script>
 import GroupItem from '../group-item/GroupItem.vue';
 import styles from './GroupsBar.module.css';
 import useCatalogStore from '../../stores/catalogStore';
-import { storeToRefs } from 'pinia';
+import { mapState, mapActions } from 'pinia';
 
-const store = useCatalogStore();
-const { catalogs } = storeToRefs(store);
-const { filterChangeHandler } = store;
+export default {
+  components: {
+    GroupItem,
+  },
 
-const theme = ref<string>('light');
+  setup() {
+    return {
+      styles,
+    }
+  },
 
-const toggleTheme = () => {
-  const oldValue = theme.value;
-  theme.value = theme.value === 'light' ? 'dark' : 'light';
+  data() {
+    return {
+      theme: 'light',
+    }
+  },
 
-  document.documentElement.classList.remove(oldValue);
-  document.documentElement.classList.add(theme.value);
-};
+  computed: {
+    ...mapState(useCatalogStore, ['catalogs']),
+  },
 
+  methods: {
+    ...mapActions(useCatalogStore, ['filterChangeHandler']),
+    toggleTheme() {
+      const oldValue = this.theme;
+      this.theme = this.theme === 'light' ? 'dark' : 'light';
+      document.documentElement.classList.remove(oldValue);
+      document.documentElement.classList.add(this.theme);
+    }
+  }
+}
 </script>
 
 <template>

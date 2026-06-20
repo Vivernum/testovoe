@@ -1,18 +1,41 @@
-<script setup lang="ts">
+<script>
 import styles from './ProductsSection.module.css';
-import { storeToRefs } from 'pinia';
-import type { ProductsSectionProps } from './types';
 import ProductItem from '../product/ProductItem.vue';
 import GroupItem from '../group-item/GroupItem.vue';
 import SearchInput from '../search-input/SearchInput.vue';
 import useCatalogStore from '../../stores/catalogStore';
+import { mapState, mapActions } from 'pinia';
 
-const { openModal } = defineProps<ProductsSectionProps>();
+export default {
 
-const store = useCatalogStore();
-const { filteredProducts } = storeToRefs(store);
-const { filterChangeHandler } = store;
+  components: {
+    ProductItem,
+    GroupItem,
+    SearchInput,
+  },
 
+  setup() {
+    return {
+      styles,
+    }
+  },
+
+  props: {
+    openModal: {
+      type: Function,
+      required: false,
+    }
+  },
+
+  computed: {
+    ...mapState(useCatalogStore, ['filteredProducts']),
+  },
+
+  methods: {
+    ...mapActions(useCatalogStore, ['filterChangeHandler']),
+  }
+
+}
 </script>
 
 <template>

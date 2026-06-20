@@ -1,28 +1,43 @@
-<script setup lang="ts">
-import { onMounted, ref } from 'vue';
+<script>
+import useCatalogStore from './components/shared/stores/catalogStore';
+import { mapState, mapActions } from 'pinia';
 import CatalogPage from './components/pages/catalogPage/CatalogPage.vue';
-import useCatalogStore from './components/shared/stores/catalogStore.ts';
-import { storeToRefs } from 'pinia';
 
-const store = useCatalogStore();
-const { isCatalogLoaded } = storeToRefs(store);
-const { updateCatalogItems } = store;
-const error = ref<unknown | null>(null);
+export default {
+  components: {
+    CatalogPage
+  },
+  data() {
+    return {
+      error: null
+    }
+  },
 
-onMounted(async () => {
-  try {
-    const result = await window.electronAPI.getCatalog();
-    updateCatalogItems(result);
-  } catch (err) {
-    error.value = err;
-    console.log('Failed to load catalog:', err);
+  computed: {
+    ...mapState(useCatalogStore, ['isCatalogLoaded']),
+  },
+
+  methods: {
+    ...mapActions(useCatalogStore, ['updateCatalogItems']),
+  },
+  async mounted() {
+    try {
+      const result = await window.electronAPI.getCatalog();
+      this.updateCatalogItems(result);
+    } catch (err) {
+      this.error = err;
+      console.log('Failed to load catalog:', err);
+    }
   }
-});
+}
+
 </script>
 
 <template>
-  <div v-if="!isCatalogLoaded">Загрузка...</div>
-  <CatalogPage
-    v-else-if="isCatalogLoaded"
-  />
+  <div>
+    <div v-if="!isCatalogLoaded">Загрузка...</div>
+    <CatalogPage
+      v-else-if="isCatalogLoaded"
+    />
+  </div>
 </template>

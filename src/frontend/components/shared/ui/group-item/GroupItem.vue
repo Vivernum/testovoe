@@ -1,8 +1,26 @@
-<script setup lang="ts">
+<script>
 import styles from './GroupItem.module.css';
-import type { GroupItemProps } from './types';
 
-const { item, callback } = defineProps<GroupItemProps>();
+export default {
+  setup() {
+    return {
+      styles,
+    }
+  },
+
+  props: {
+    item: {
+      id: Number,
+      idParent: Number | null,
+      name: String,
+      logo: String | null,
+    },
+    callback: {
+      type: Function,
+      required: false,
+    }
+  }
+}
 </script>
 
 <template>

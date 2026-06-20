@@ -1,21 +1,41 @@
-<script setup lang="ts">
-import { ref } from 'vue';
-import type { CatalogItem } from '../../../types';
+<script>
 import GroupsBar from '../../shared/ui/groups-bar/GroupsBar.vue';
 import ProductsSection from '../../shared/ui/products-sectoin/ProductsSection.vue';
-import styles from './CatalogPage.module.css';
 import Modal from '../../shared/ui/modal-window/Modal.vue';
+import styles from './CatalogPage.module.css';
 
-let isModalOpen = ref<boolean>(false);
-let modalContent = ref<CatalogItem | null>(null);
+export default {
+  components: {
+    GroupsBar,
+    ProductsSection,
+    Modal,
+  },
 
-const openModal = (item: CatalogItem) => {
-  isModalOpen.value = true;
-  modalContent.value = item;
+  setup() {
+    return {
+      styles
+    }
+  },
+
+  data() {
+    return {
+      isModalOpen: false,
+      modalContent: null,
+    }
+  },
+
+  methods: {
+    openModal(item) {
+      this.isModalOpen = true;
+      this.modalContent = item;
+    },
+
+    closeModal() {
+      this.isModalOpen = false;
+    }
+  }
 }
-const closeModal = () => {
-  isModalOpen.value = false;
-}
+
 </script>
 
 <template>

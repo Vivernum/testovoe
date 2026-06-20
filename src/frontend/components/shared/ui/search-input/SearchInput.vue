@@ -1,37 +1,54 @@
-<script setup lang="ts">
-import { computed, ref } from 'vue';
+<script>
 import styles from './SearchInput.module.css';
-import type { SearchInputProps } from './types';
 import useCatalogStore from '../../stores/catalogStore';
-import { storeToRefs } from 'pinia';
+import { mapState, mapActions } from 'pinia';
 
-const { openModal } = defineProps<SearchInputProps>();
+export default {
+  setup() {
+    return {
+      styles,
+    }
+  },
 
-const store = useCatalogStore();
-const { searchQuery, filteredItems } = storeToRefs(store);
+  props: {
+    openModal: {
+      type: Function,
+      required: true,
+    }
+  },
 
-const isDropdownOpen = ref(false);
+  data() {
+    return {
+      isDropdownOpen: false,
+    }
+  },
 
-const showDropdown = computed(() => 
-  isDropdownOpen.value && filteredItems.value.length > 0
-);
+  computed: {
+    ...mapState(useCatalogStore, ['filteredItems']),
+    showDropdown() {
+      return this.filteredItems.length > 0 && this.isDropdownOpen;
+    }
+  },
 
-const handleInput = (event: Event) => {
-  searchQuery.value = (event.target as HTMLInputElement).value;
-  isDropdownOpen.value = true;
-};
+  methods: {
+    ...mapActions(useCatalogStore, ['setSearchQuery']),
+    handleInput(event) {
+      this.setSearchQuery(event.target.value);
+      this.isDropdownOpen = true;
+    },
 
-const selectItem = (item: string) => {
-  searchQuery.value = item;
-  isDropdownOpen.value = false;
-};
+    selectItem(item) {
+      this.setSearchQuery(item);
+      this.isDropdownOpen = false;
+    },
 
-const handleKeyDown = (event: KeyboardEvent) => {
-  if (event.key === 'Escape') {
-    isDropdownOpen.value = false;
+    handleKeyDown(event) {
+      if (event.key === 'Escape') {
+        this.isDropdownOpen = false;
+      }
+    }
   }
 }
-
 </script>
 
 <template>

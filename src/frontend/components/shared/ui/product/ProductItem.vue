@@ -1,11 +1,41 @@
-<script setup lang="ts">
+<script>
 import styles from './ProductItem.module.css';
-import type { ProductItemProps } from './types';
-const {
-  item,
-  openModal,
-} = defineProps<ProductItemProps>();
 
+export default {
+  setup() {
+    return {
+      styles,
+    }
+  },
+
+  props: {
+    item: {
+      id: Number,
+      idGroup: Number | null,
+      product: {
+        id: Number,
+        name: String,
+        price: Number,
+        description: {
+          type: String,
+          required: false,
+        },
+        weight: {
+          type: Number,
+          required: false,
+        },
+        unitType: {
+          type: String,
+          required: false,
+        },
+      }
+    },
+    openModal: {
+      type: Function,
+      required: true,
+    }
+  }
+}
 </script>
 
 <template>
